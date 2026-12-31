@@ -373,7 +373,8 @@ button{font-family:inherit}
 
 .demo-urlbar{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 8px 8px 12px;box-shadow:var(--shadow);min-height:44px}
 .demo-urlbar .ic{color:var(--muted);width:14px;height:14px}
-.demo-typed{flex:1;min-width:0;font:500 12px var(--mono);color:var(--text-2);overflow:hidden;white-space:nowrap;display:block;width:0;animation:demoType 12s steps(45,end) infinite}
+.demo-typed{flex:1;min-width:0;font:500 12px var(--mono);color:var(--text-2);overflow:hidden;white-space:nowrap;display:block}
+.demo-typed-in{display:block;width:0;overflow:hidden;white-space:nowrap;animation:demoType 12s steps(45,end) infinite}
 @keyframes demoType{0%{width:0ch}20%{width:45ch}100%{width:45ch}}
 .demo-parse-btn{flex:none;display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--blue);border-radius:6px;padding:6px 12px;animation:demoPress 12s linear infinite}
 @keyframes demoPress{0%,18%{background:#9DB7F0;transform:none}20%,22%{background:var(--blue-h);transform:scale(.95)}24%,100%{background:var(--blue);transform:none}}
@@ -422,7 +423,7 @@ button{font-family:inherit}
 @media (prefers-reduced-motion:reduce){
   .demo-win *,.ts1,.ts2,.ts3{animation:none !important}
   .demo-repo,.demo-asset,.demo-queue{opacity:1 !important;transform:none !important}
-  .demo-typed{width:45ch !important}
+  .demo-typed-in{width:auto !important}
   .demo-q-fill{width:100% !important;background:#16A34A !important}
   .demo-q-status .during,.demo-q-bot .during{display:none !important}
   .demo-q-status .done,.demo-q-bot .done{opacity:1 !important}
@@ -773,7 +774,7 @@ button{font-family:inherit}
         <div class="demo-body">
           <div class="demo-urlbar">
             <svg class="ic"><use href="#i-link"/></svg>
-            <span class="demo-typed">https://github.com/rustdesk/rustdesk/releases</span>
+            <span class="demo-typed"><span class="demo-typed-in">https://github.com/rustdesk/rustdesk/releases</span></span>
             <span class="demo-parse-btn">解析链接</span>
           </div>
 

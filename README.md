@@ -9,7 +9,7 @@
 
 **新手教程 · 流程演示**（循环播放：粘贴链接 → 解析资产 → 下载完成；模拟画面，不会真实下载）
 
-![Github下载器 - 新手教程流程演示](assets/demo-tutorial.png)
+![Github下载器 - 新手教程流程演示](assets/demo-tutorial.gif)
 
 **下载页 · 解析 Release 资产**（示例：搜索并解析 BaaRai/ARTEX）
 

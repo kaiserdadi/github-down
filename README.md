@@ -15,6 +15,10 @@
 
 ![Github下载器 - 下载页解析资产](assets/screenshot-download.png)
 
+**工具库 · 下载记录与检查更新**（真实下载过的文件记录在本机，可按系统筛选、检查更新、重新下载）
+
+![Github下载器 - 工具库](assets/screenshot-library.png)
+
 ## 目录结构
 
 ```

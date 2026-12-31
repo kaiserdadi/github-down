@@ -2,6 +2,19 @@
 
 开源且永久免费的 GitHub 加速下载工具 · v1.0.0 · 白色企业官网风界面 · 适用于 Windows / macOS / Linux
 
+- 🌐 **在线体验（豆包版）**：<https://4mp7jsafswyhf.doubao.link/app/app_17n0gkcxwc7>
+- 💻 **GitHub 仓库**：<https://github.com/kaiserdadi/github-downloding>
+
+## 界面预览
+
+**新手教程 · 流程演示**（循环播放：粘贴链接 → 解析资产 → 下载完成；模拟画面，不会真实下载）
+
+![Github下载器 - 新手教程流程演示](assets/demo-tutorial.png)
+
+**下载页 · 解析 Release 资产**（示例：搜索并解析 BaaRai/ARTEX）
+
+![Github下载器 - 下载页解析资产](assets/screenshot-download.png)
+
 ## 目录结构
 
 ```
@@ -10,6 +23,8 @@ github-downloding/（仓库：https://github.com/kaiserdadi/github-downloding）
 ├── main.js         桌面版主进程（Electron）：窗口、选择文件夹、写文件
 ├── preload.js      桌面版预加载桥：把「选择文件夹 / 写入文件」暴露给页面
 ├── package.json    桌面版依赖与打包配置
+├── assets/         界面预览图（README 用）
+├── LICENSE         MIT 开源协议
 └── README.md       本说明
 ```
 

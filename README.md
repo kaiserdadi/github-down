@@ -1,9 +1,9 @@
-# Github下载器（Github Downloding）
+# Github下载器（Github-down）
 
 开源且永久免费的 GitHub 加速下载工具 · v1.0.0 · 白色企业官网风界面 · 适用于 Windows / macOS / Linux
 
 - 🌐 **在线体验（豆包版）**：<https://4mp7jsafswyhf.doubao.link/app/app_17n0gkcxwc7>
-- 💻 **GitHub 仓库**：<https://github.com/kaiserdadi/github-downloding>
+- 💻 **GitHub 仓库**：<https://github.com/kaiserdadi/github-down>
 
 ## 界面预览
 
@@ -18,7 +18,7 @@
 ## 目录结构
 
 ```
-github-downloding/（仓库：https://github.com/kaiserdadi/github-downloding）
+github-down/（仓库：https://github.com/kaiserdadi/github-down）
 ├── index.html      完整界面与全部功能（单文件，内联 CSS/JS，无外部依赖）
 ├── main.js         桌面版主进程（Electron）：窗口、选择文件夹、写文件
 ├── preload.js      桌面版预加载桥：把「选择文件夹 / 写入文件」暴露给页面
@@ -39,7 +39,7 @@ github-downloding/（仓库：https://github.com/kaiserdadi/github-downloding）
 
 ## 用法二：桌面客户端（Electron，Windows / Linux / macOS 通用）
 
-需要先装好 [Node.js](https://nodejs.org/) 18 及以上版本，然后在本目录（`github-downloding/`）执行：
+需要先装好 [Node.js](https://nodejs.org/) 18 及以上版本，然后在本目录（`github-down/`）执行：
 
 ```bash
 npm install        # 安装依赖（首次需要联网，会下载 Electron）

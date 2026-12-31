@@ -1,5 +1,5 @@
 'use strict';
-/* Github下载器（Github Downloding）桌面版 · Electron 主进程
+/* Github下载器（Github-down）桌面版 · Electron 主进程
    负责：创建窗口、选择保存文件夹（系统原生对话框）、把下载内容写入文件夹 */
 const { app, BrowserWindow, ipcMain, dialog, shell, Menu } = require('electron');
 const path = require('node:path');
@@ -46,7 +46,7 @@ function createWindow(){
     height: 880,
     minWidth: 980,
     minHeight: 640,
-    title: 'Github下载器（Github Downloding）',
+    title: 'Github下载器（Github-down）',
     backgroundColor: '#ffffff',
     autoHideMenuBar: true,
     webPreferences: {
